@@ -1,0 +1,25 @@
+.gallery-item {
+  text-align: center;
+}
+.gallery-item img {
+  width: 300px;
+  aspect-ratio: 1.5;
+  object-fit: fill;
+  border-radius: 12px;
+  cursor: zoom-in;
+  transition: 0.8s ease;
+}
+.gallery-item img:hover {
+  transform: scale(1.1);
+}
+@media (max-width: 1091px){
+    .gallery-item img{
+        width: 350px;
+    }
+}
+@media (max-width: 900px) {
+  .gallery-item img {
+    width: 280px;
+    aspect-ratio: 1.5;
+  }
+}
